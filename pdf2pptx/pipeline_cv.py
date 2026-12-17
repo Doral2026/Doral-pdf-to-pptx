@@ -20,7 +20,7 @@ PDF → PPTX 重建 Pipeline（OpenCV Telea 轻量版）
 依赖: numpy, pypdfium2, PIL, python-pptx, opencv-python
 """
 
-# Copyright (c) 2026 Doral · Apache-2.0 · github.com/Doral2026/pdf-to-pptx
+# Copyright (c) 2026 Doral · Apache-2.0 · github.com/Doral2026/Doral-pdf-to-pptx
 __author__ = "Doral"
 
 import argparse

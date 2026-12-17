@@ -21,8 +21,8 @@ Download `PDF转PPTX-GitHub.zip` (~7 MB) from Releases, unzip, and double-click 
 **Option 2 — From source (Python 3.12)**
 
 ```bash
-git clone https://github.com/Doral2026/pdf-to-pptx.git
-cd pdf-to-pptx/pdf2pptx
+git clone https://github.com/Doral2026/Doral-pdf-to-pptx.git
+cd Doral-pdf-to-pptx/pdf2pptx
 pip install -r requirements.lock
 export MINERU_MODEL_SOURCE=modelscope
 python server.py --open          # web UI on 127.0.0.1

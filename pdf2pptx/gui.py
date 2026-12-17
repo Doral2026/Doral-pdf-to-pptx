@@ -12,7 +12,7 @@ PDF → PPTX 转换器 GUI (v3 — 便携分发版)
 技术栈: tkinter + tkinterdnd2 (拖拽支持)
 """
 
-# Copyright (c) 2026 Doral · Apache-2.0 · github.com/Doral2026/pdf-to-pptx
+# Copyright (c) 2026 Doral · Apache-2.0 · github.com/Doral2026/Doral-pdf-to-pptx
 __author__ = "Doral"
 
 import json

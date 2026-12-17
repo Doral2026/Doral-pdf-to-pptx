@@ -13,7 +13,7 @@
 ![License](https://img.shields.io/badge/license-Apache--2.0-green)
 ![Python](https://img.shields.io/badge/python-3.12+-blue)
 ![Platform](https://img.shields.io/badge/platform-macOS%20Apple%20Silicon-black)
-![Release](https://img.shields.io/github/v/release/Doral2026/pdf-to-pptx)
+![Release](https://img.shields.io/github/v/release/Doral2026/Doral-pdf-to-pptx)
 
 ## 它解决什么问题 / Why
 
@@ -36,8 +36,8 @@
 **方式二：从源码运行（已有 Python 3.12 环境）**
 
 ```bash
-git clone https://github.com/Doral2026/pdf-to-pptx.git
-cd pdf-to-pptx/pdf2pptx
+git clone https://github.com/Doral2026/Doral-pdf-to-pptx.git
+cd Doral-pdf-to-pptx/pdf2pptx
 pip install -r requirements.lock          # 全 pin 版本，含 MinerU 3.2.0
 export MINERU_MODEL_SOURCE=modelscope     # 模型自动下载
 python server.py --open                   # Web 界面（127.0.0.1）

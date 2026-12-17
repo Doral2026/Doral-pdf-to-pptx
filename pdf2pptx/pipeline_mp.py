@@ -17,7 +17,7 @@ PDF → PPTX 重建 Pipeline（多进程加速版）
  python3 pipeline_mp.py input.pdf output.pptx --tmp-dir /tmp/mywork
 """
 
-# Copyright (c) 2026 Doral · Apache-2.0 · github.com/Doral2026/pdf-to-pptx
+# Copyright (c) 2026 Doral · Apache-2.0 · github.com/Doral2026/Doral-pdf-to-pptx
 __author__ = "Doral"
 
 import argparse

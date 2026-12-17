@@ -16,7 +16,7 @@ FastAPI 后端：
 用法: python3 server.py [--port 8765]
 """
 
-# Copyright (c) 2026 Doral · Apache-2.0 · github.com/Doral2026/pdf-to-pptx
+# Copyright (c) 2026 Doral · Apache-2.0 · github.com/Doral2026/Doral-pdf-to-pptx
 __author__ = "Doral"
 
 import argparse

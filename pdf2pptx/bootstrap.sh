@@ -2,7 +2,7 @@
 # PDF转PPTX GitHub 版 · 阶段0 引导
 # 负责：下载免安装 Python 运行时（断点续传）→ 装最小 Web 依赖 → 启动 server
 # 之后的依赖/模型安装由 server 驱动 bootstrap.py 完成（Web 界面可见进度）
-# Author: Doral (github.com/Doral2026)
+# Author: Doral (github.com/Doral2026/Doral-pdf-to-pptx)
 
 set -u
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
