@@ -1,6 +1,6 @@
 # PDF 转 PPTX · PDF to PPTX Converter
 
-**中文** | [English](#english)
+中文 | [English](./README.en.md)
 
 把 PDF 重建为**可编辑**的 PPTX：AI 版面识别 → 擦除原文字 → 写回真实文本框。全程本地离线处理，数据不出本机。
 
@@ -90,63 +90,3 @@ python3 build_portable.py          # 全量便携包（内置运行时+模型，
 ## 许可证 / License
 
 [Apache-2.0](LICENSE) · 内置的 IOPaint 源码保留其原 Apache-2.0 许可 / The vendored IOPaint source retains its original Apache-2.0 license.
-
----
-
-<a id="english"></a>
-
-# PDF to PPTX Converter (English)
-
-Rebuild PDFs into **editable** PowerPoint files: AI layout analysis → erase original text → restore real, precisely positioned text boxes. Everything runs locally and offline — your documents never leave your machine.
-
-<p align="center">
-  <img src="docs/screenshot/web-ui.png" alt="Web UI" width="720">
-</p>
-
-## Why
-
-Copy-pasting from PDFs (especially single-page exports from Keynote or design tools) produces scattered text fragments. This tool parses the layout with MinerU, renders each page as an image, inpaints the text regions, and writes the recognized text back as editable text boxes — giving you clean, structured, editable slides.
-
-## Quick Start
-
-**Option 1 — GitHub Release (macOS Apple Silicon)**
-
-Download `PDF转PPTX-GitHub.zip` (~7 MB) from Releases, unzip, and double-click `PDF转PPTX.app`. First launch runs a one-time setup (10–40 min): downloads a self-contained Python runtime, installs pinned dependencies, and fetches models from ModelScope. The web UI then opens in your browser automatically.
-
-**Option 2 — From source (Python 3.12)**
-
-```bash
-git clone https://github.com/Doral2026/pdf-to-pptx.git
-cd pdf-to-pptx/pdf2pptx
-pip install -r requirements.lock
-export MINERU_MODEL_SOURCE=modelscope
-python server.py --open          # web UI on 127.0.0.1
-```
-
-**Single-file CLI conversion:**
-
-```bash
-python pipeline_cv.py input.pdf output.pptx --engine cv --dpi 150
-```
-
-## Options
-
-| Option | Default | Description |
-|---|---|---|
-| DPI | 150 | Render resolution; use 200–250 for scans or small text |
-| Language | `ch` | OCR language: `ch` (Chinese) / `en` (English) |
-| Engine | `cv` | `cv` = OpenCV Telea (fast) / `lama` = deep-learning inpainting (slow, cleaner) |
-| Watermark erase | On | Erase the fixed bottom-right watermark region |
-
-## How It Works
-
-```
-PDF ─▶ MinerU layout analysis (layout + OCR) ─▶ full-page rendering (pypdfium2)
-    ─▶ text-region inpainting (OpenCV Telea / LaMa) ─▶ editable PPTX (python-pptx)
-```
-
-Progress for all four stages streams live over SSE; failures expand with error logs. Job history persists under `~/Library/Application Support/PDF转PPTX/`.
-
-## License
-
-[Apache-2.0](LICENSE). The vendored IOPaint source (`IOPaint-main/`) retains its original Apache-2.0 license.
