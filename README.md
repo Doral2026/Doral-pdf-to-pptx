@@ -8,7 +8,7 @@
 
 **English**: **The last mile for AI slides** — decks from NotebookLM-style AI tools look great but export only as image-style PDFs with the text baked in. This tool turns those non-editable, image-based PDFs into **truly editable PPTX**: AI layout recognition (MinerU) → erase the original text (OpenCV Telea / LaMa) → write real text boxes back in place. 100% local & offline; your documents never leave the machine.
 
-🧩 **适用客户端**：NotebookLM、Gamma、Genspark、Manus、Kimi 等**任何能导出 PDF 幻灯片的 AI 工具**——只要导出的页面是"图片式"PDF，本工具都能把它还原为可编辑 pptx。
+🔗 **支持的幻灯片来源**：NotebookLM、Gamma、Genspark、Manus、Kimi 等**任何能导出 PDF 幻灯片的 AI 工具**——只要导出的页面是"图片式"PDF，本工具都能把它还原为可编辑 pptx。
 
 <p align="center">
   <img src="docs/screenshot/web-ui.png" alt="Web 界面 / Web UI" width="720">

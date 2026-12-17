@@ -6,7 +6,7 @@ English | [中文](./README.md)
 
 How: AI layout recognition (MinerU) reads the position and content of every text block → the original text is erased from the page image (OpenCV Telea / LaMa) → real text boxes are written back at the exact original positions. Everything runs locally and offline — your documents never leave your machine.
 
-🧩 **Works with**: NotebookLM, Gamma, Genspark, Manus, Kimi — and **any AI slide tool that can export PDF slides**. As long as the exported pages are image-style PDFs, they can be rebuilt into an editable PPTX.
+🔗 **Works with AI slide tools**: NotebookLM, Gamma, Genspark, Manus, Kimi — and **any AI tool that can export PDF slides**. As long as the exported pages are image-style PDFs, they can be rebuilt into an editable PPTX.
 
 <p align="center">
   <img src="docs/screenshot/web-ui.png" alt="Web UI" width="720">
