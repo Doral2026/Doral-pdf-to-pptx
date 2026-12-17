@@ -1,0 +1,25 @@
+# 系统与缓存
+.DS_Store
+__pycache__/
+*.pyc
+*.tar.gz
+
+# 私人内容与本地产物（不入库）
+dist/
+.uploads/
+.trae-html-share-packages/
+.finesse/
+.workbuddy/
+.screenshots/
+中国宽松政策/
+测试/
+PDF转PPTX.app/
+PDF转PPTX.command
+
+# 模型权重与转换产物（运行时自动下载/生成）
+pdf2pptx/models/
+pdf2pptx/*_output.pptx
+pdf2pptx/*_output.colors.json
+pdf2pptx/*_output.pdf
+MinerU-master/
+PaddleOCR-main/
