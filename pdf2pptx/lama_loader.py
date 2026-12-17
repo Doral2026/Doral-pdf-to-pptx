@@ -6,6 +6,9 @@ IOPaint LaMa 轻量加载器 — 绕过 __init__.py 的全量模型导入，只�
     result = eraser.erase(image, mask)
 """
 
+# Copyright (c) 2026 Doral · Apache-2.0 · github.com/Doral2026/pdf-to-pptx
+__author__ = "Doral"
+
 import sys
 import os
 import importlib.util

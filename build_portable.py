@@ -16,6 +16,9 @@ PDF转PPTX 便携版一键打包脚本 (macOS arm64)
   python3 build_portable.py --skip-pip # 跳过依赖安装（已有 runtime 时增量构建）
 """
 
+# Copyright (c) 2026 Doral · Apache-2.0 · github.com/Doral2026/pdf-to-pptx
+__author__ = "Doral"
+
 import argparse
 import shutil
 import subprocess

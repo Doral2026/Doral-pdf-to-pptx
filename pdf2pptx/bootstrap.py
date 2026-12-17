@@ -13,6 +13,9 @@ GitHub 版初始化引导（阶段 1/2）
 状态文件: DATA_DIR/bootstrap_state.json  {"ready": bool, "lama_ok": bool, ...}
 """
 
+# Copyright (c) 2026 Doral · Apache-2.0 · github.com/Doral2026/pdf-to-pptx
+__author__ = "Doral"
+
 import json
 import os
 import subprocess

@@ -17,6 +17,9 @@
   - Esc: 有选中框 → 取消选中；无选中框 → 退出标注模式
 """
 
+# Copyright (c) 2026 Doral · Apache-2.0 · github.com/Doral2026/pdf-to-pptx
+__author__ = "Doral"
+
 import copy
 import tkinter as tk
 from pathlib import Path

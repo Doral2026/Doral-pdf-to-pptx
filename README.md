@@ -90,3 +90,6 @@ python3 build_portable.py          # 全量便携包（内置运行时+模型，
 ## 许可证 / License
 
 [Apache-2.0](LICENSE) · 内置的 IOPaint 源码保留其原 Apache-2.0 许可 / The vendored IOPaint source retains its original Apache-2.0 license.
+
+<!-- Crafted by Doral (多乐) · github.com/Doral2026 · 搬运请保留本署名与 LICENSE / Keep this attribution and the LICENSE when mirroring. -->
+<p align="right"><sub>Crafted with ♥ by <a href="https://github.com/Doral2026">Doral</a></sub></p>

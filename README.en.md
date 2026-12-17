@@ -55,3 +55,6 @@ Progress for all four stages streams live over SSE; failures expand with error l
 ## License
 
 [Apache-2.0](LICENSE). The vendored IOPaint source (`IOPaint-main/`) retains its original Apache-2.0 license.
+
+<!-- Crafted by Doral (多乐) · github.com/Doral2026 · 搬运请保留本署名与 LICENSE / Keep this attribution and the LICENSE when mirroring. -->
+<p align="right"><sub>Crafted with ♥ by <a href="https://github.com/Doral2026">Doral</a></sub></p>
